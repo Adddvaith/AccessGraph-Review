@@ -1,0 +1,34 @@
+{
+  "review": [
+    {
+      "user": "buyer7",
+      "grant": "payments",
+      "gap": 0.666666666666667,
+      "peer_count": 7
+    },
+    {
+      "user": "finance0",
+      "grant": "invoices",
+      "gap": 0.016872971940723458,
+      "peer_count": 6
+    },
+    {
+      "user": "finance1",
+      "grant": "invoices",
+      "gap": 0.016872971940723458,
+      "peer_count": 6
+    },
+    {
+      "user": "finance2",
+      "grant": "invoices",
+      "gap": 0.016872971940723458,
+      "peer_count": 6
+    },
+    {
+      "user": "finance3",
+      "grant": "invoices",
+      "gap": 0.016872971940723458,
+      "peer_count": 6
+    }
+  ]
+}

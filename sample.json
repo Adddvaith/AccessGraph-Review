@@ -1,0 +1,82 @@
+{
+  "accounts": {
+    "buyer0": [
+      "orders",
+      "inventory",
+      "vendors"
+    ],
+    "buyer1": [
+      "orders",
+      "inventory",
+      "vendors"
+    ],
+    "buyer2": [
+      "orders",
+      "inventory",
+      "vendors"
+    ],
+    "buyer3": [
+      "orders",
+      "inventory",
+      "vendors"
+    ],
+    "buyer4": [
+      "orders",
+      "inventory",
+      "vendors"
+    ],
+    "buyer5": [
+      "orders",
+      "inventory",
+      "vendors"
+    ],
+    "buyer6": [
+      "orders",
+      "inventory",
+      "vendors"
+    ],
+    "finance0": [
+      "ledger",
+      "payments",
+      "invoices"
+    ],
+    "finance1": [
+      "ledger",
+      "payments",
+      "invoices"
+    ],
+    "finance2": [
+      "ledger",
+      "payments",
+      "invoices"
+    ],
+    "finance3": [
+      "ledger",
+      "payments",
+      "invoices"
+    ],
+    "finance4": [
+      "ledger",
+      "payments",
+      "invoices"
+    ],
+    "finance5": [
+      "ledger",
+      "payments",
+      "invoices"
+    ],
+    "finance6": [
+      "ledger",
+      "payments",
+      "invoices"
+    ],
+    "buyer7": [
+      "orders",
+      "inventory",
+      "vendors",
+      "payments"
+    ]
+  },
+  "rank": 2,
+  "limit": 5
+}
